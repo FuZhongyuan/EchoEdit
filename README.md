@@ -45,7 +45,7 @@ The number of editing steps should be chosen according to the type of audio:
   edit more room to converge on complex timbral and musical changes.
 - **Real-world audio editing** (e.g. field recordings, speech-in-scene, or
   natural ambience): use `--steps 8`. Shorter schedules are more robust for
-  real recordings, where aggressive editing can introduce artifacts.
+  real recordings.
 
 For example:
 
