@@ -1,0 +1,642 @@
+[
+    {
+        "Uid": "-9qM9_6GMwA_90000_100000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add a woman talking.",
+        "Original_prompt": "A sprayer is hissing.",
+        "Target_prompt": "A sprayer is hissing, with a woman talking."
+    },
+    {
+        "Uid": "-fnFbk_3g_c_2000_12000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add car honking.",
+        "Original_prompt": "Inside a public bus, some people speak",
+        "Target_prompt": "Inside a public bus, some people speak, suddenly car honking."
+    },
+    {
+        "Uid": "-4k2KQXBucU_200000_210000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add audience cheering.",
+        "Original_prompt": "Vehicle racing by.",
+        "Target_prompt": "Vehicle racing by with audience cheering."
+    },
+    {
+        "Uid": "0e2iNqSDeA0_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add woman laughing.",
+        "Original_prompt": "Two women speak over quiet smacks.",
+        "Target_prompt": "Two women speak over quiet smacks then laughing."
+    },
+    {
+        "Uid": "-EFu7tP-QEk_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add electronic beeps.",
+        "Original_prompt": "Water gurgling and a machine revving up.",
+        "Target_prompt": "Water gurgling and a machine revving up, with electronic beeps."
+    },
+    {
+        "Uid": "-8mcyL3kWNQ_330000_340000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add man shouting.",
+        "Original_prompt": "Emergency vehicle siren passing by.",
+        "Target_prompt": "Emergency vehicle siren passing by with a man shouting."
+    },
+    {
+        "Uid": "-IgLXOL0DKw_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add the sound of thunder.",
+        "Original_prompt": "It is windy and raining, after a few seconds a man speaks.",
+        "Target_prompt": "It is windy, raining and thundering, after a few seconds a man speaks."
+    },
+    {
+        "Uid": "-2GlU3e0nTU_170000_180000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add gunshot.",
+        "Original_prompt": "Man speaking and car sirens.",
+        "Target_prompt": "After a gunshot, man speaking and car sirens."
+    },
+    {
+        "Uid": "--YiwOrObMM_60000_70000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add wind blowing.",
+        "Original_prompt": "A bird is making noises in the distance.",
+        "Target_prompt": "A bird is making noises in the distance with wind blowing."
+    },
+    {
+        "Uid": "-5G8-A2YtEU_11000_21000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add the sound of car crash.",
+        "Original_prompt": "An engine revving and accelerating.",
+        "Target_prompt": "An engine revving and accelerating with a sound of car crash.."
+    },
+    {
+        "Uid": "-0term1xZJg_80000_90000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add clock ticking.",
+        "Original_prompt": "Pounding is occurring and an insect is buzzing.",
+        "Target_prompt": "Pounding is occurring and an insect is buzzing with a clock ticking."
+    },
+    {
+        "Uid": "06JVJbOIFno_0_10000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add piano music.",
+        "Original_prompt": "Applause from audience.",
+        "Target_prompt": "Applause from audience with pinao music."
+    },
+    {
+        "Uid": "-2xUX-0HJ_k_10000_20000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add frogs croaking.",
+        "Original_prompt": "Lots of ducks quacking.",
+        "Target_prompt": "Lots of ducks quacking and frogs croaking."
+    },
+    {
+        "Uid": "-ZgUXgJn4U0_0_10000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add keyboard typing.",
+        "Original_prompt": "A phone rings three times and then connects.",
+        "Target_prompt": "With keyboard typing, a phone rings three times and then connects."
+    },
+    {
+        "Uid": "-4B1PkgXOMI_80000_90000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add coughing.",
+        "Original_prompt": "Sniffling, heavy breathing and a sneeze.",
+        "Target_prompt": "Sniffling, heavy breathing, coughing and a sneeze."
+    },
+    {
+        "Uid": "-GlyNVaSgtU_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add helicopter roaring.",
+        "Original_prompt": "Wind, water, gurgling water.",
+        "Target_prompt": "Wind, water, gurgling water and helicopter roaring."
+    },
+    {
+        "Uid": "-Pfqe1LcYXw_20000_30000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add paper rustling.",
+        "Original_prompt": "A soft mechanical switching and a beep, repeating frequently.",
+        "Target_prompt": "A soft mechanical switching and a beep, repeating frequently, with paper rustling."
+    },
+    {
+        "Uid": "--C2fgwf0vg_200000_210000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add bird chirping.",
+        "Original_prompt": "A man talking and walking on leaves.",
+        "Target_prompt": "A man talking and walking on leaves in bird chirping."
+    },
+    {
+        "Uid": "0F87ERBM2RI_130000_140000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add horse neighing.",
+        "Original_prompt": "Steady rain and heavy wind.",
+        "Target_prompt": "Steady rain and heavy wind with horse neighing."
+    },
+    {
+        "Uid": "-8yCp5GagJA_500000_510000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add doorbell ringing.",
+        "Original_prompt": "The water tap was running water out of the faucet.",
+        "Target_prompt": "The water tap was running water out of the faucet with doorbell ringing."
+    },
+    {
+        "Uid": "-GtmLu0wDP8_330000_340000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add baby crying.",
+        "Original_prompt": "Adult man and women having a conversation.",
+        "Target_prompt": "Adult man and women having a conversation while a baby crying."
+    },
+    {
+        "Uid": "ktuquc565Iw_40000_50000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add rain pattering on the water",
+        "Original_prompt": "A boat engine runs.",
+        "Target_prompt": "A boat engine runs, with rain pattering on the water."
+    },
+    {
+        "Uid": "-7G6h-Qr0_E_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add drum thumping.",
+        "Original_prompt": "Children are talking and laughing.",
+        "Target_prompt": "Children are talking and laughing with drum thumping."
+    },
+    {
+        "Uid": "-Gz3fJ1ZDCQ_0_10000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add cat meowing.",
+        "Original_prompt": "Typing on keyboard followed by short footsteps.",
+        "Target_prompt": "Typing on keyboard followed by short footsteps with cat meowing."
+    },
+    {
+        "Uid": "-3zdszDDTrg_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add applause.",
+        "Original_prompt": "Male have a narration of the speech.",
+        "Target_prompt": "Male have a narration of the speech in applause."
+    },
+    {
+        "Uid": "23lo3xL7sPU_0_10000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add man shouting for help.",
+        "Original_prompt": "Helicopter blades spinning and echoing.",
+        "Target_prompt": "Helicopter blades spinning and echoing with a man shouting for help."
+    },
+    {
+        "Uid": "-81GPDp9IQY_20000_30000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add baby babbling.",
+        "Original_prompt": "Low snoring and breathing sounds.",
+        "Target_prompt": "Low snoring and breathing sounds with baby babbling."
+    },
+    {
+        "Uid": "-AFASmp1fpk_6000_16000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add car passing by.",
+        "Original_prompt": "There is a police siren.",
+        "Target_prompt": "There is a police siren and a car passing by."
+    },
+    {
+        "Uid": "-5C7hfThMu8_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add a woman singing.",
+        "Original_prompt": "A sewing machine starts and stops and starts again.",
+        "Target_prompt": "A sewing machine starts and stops and starts again with a woman singing."
+    },
+    {
+        "Uid": "-E_kI8jY2_0_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add mouse clicking.",
+        "Original_prompt": "A person is typing on a keyboard.",
+        "Target_prompt": "A person is typing on a keyboard with mouse clicking."
+    },
+    {
+        "Uid": "-YDgnw597_g_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add background music.",
+        "Original_prompt": "The crowd clapping while the man is giving speech.",
+        "Target_prompt": "The crowd clapping while the man is giving speech in background music."
+    },
+    {
+        "Uid": "-4B9Xf1b1yI_23000_33000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add duck quacking",
+        "Original_prompt": "Birds are chirping and sheep bleats.",
+        "Target_prompt": "Birds are chirping and sheep bleats with duck quacking."
+    },
+    {
+        "Uid": "-31gkaJsxIc_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add dog barking.",
+        "Original_prompt": "A man speaking angrily in the background.",
+        "Target_prompt": "A man speaking angrily in the background with dog barking."
+    },
+    {
+        "Uid": "0Ax4Xwc78Hs_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add seagulls squawking.",
+        "Original_prompt": "Raindrops falling on surface.",
+        "Target_prompt": "Raindrops falling on surface with seagulls squawking."
+    },
+    {
+        "Uid": "1LQBKRQtQHg_6000_16000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add plate shattering.",
+        "Original_prompt": "A baby starts with a faint cry and its get louder.",
+        "Target_prompt": "A baby starts with a faint cry and its get louder, then a plate shattering."
+    },
+    {
+        "Uid": "-2FVPRdbLdA_10000_20000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add people whistle.",
+        "Original_prompt": "A toilet flushing.",
+        "Target_prompt": "A toilet flushing and a people whistling."
+    },
+    {
+        "Uid": "xor9f1IaFUk_50000_60000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add a siren wailing",
+        "Original_prompt": "A woman speaks with a man on a telephone.",
+        "Target_prompt": "A woman speaks with a man on a telephone with a siren wailing in the background."
+    },
+    {
+        "Uid": "-4uLj3mZZNg_0_10000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add horse galloping.",
+        "Original_prompt": "Buzzing sounds followed by the sounds of a tiny horse neigh.",
+        "Target_prompt": "Buzzing sounds followed by the sounds of a tiny horse neigh and horse galloping."
+    },
+    {
+        "Uid": "04sA0ByatJc_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add cicadas chirping.",
+        "Original_prompt": "Water running.",
+        "Target_prompt": "Water running and cicadas chirping."
+    },
+    {
+        "Uid": "-5YLszkC2Ow_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add waterfall rushing.",
+        "Original_prompt": "Wind blows, dry grass is stepped on, a man speaks.",
+        "Target_prompt": "Wind blows, dry grass is stepped on, a man speaks with waterfall rushing."
+    },
+    {
+        "Uid": "0bnVue36sUs_10000_20000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add people talking.",
+        "Original_prompt": "An emergency vehicle siren is sounding and the horn blows several times.",
+        "Target_prompt": "An emergency vehicle siren is sounding and the horn blows several times, with people talking."
+    },
+    {
+        "Uid": "-1sGSNmgiPs_4000_14000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add rock and roll music playing.",
+        "Original_prompt": "Loud vehicle passing by.",
+        "Target_prompt": "Loud vehicle passing by playing rock and roll music."
+    },
+    {
+        "Uid": "-WmqE-i-A04_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add bell ringing.",
+        "Original_prompt": "A small steam engine churning along at a slow pace.",
+        "Target_prompt": "A small steam engine churning along at a slow pace with bell ringing."
+    },
+    {
+        "Uid": "-WhaH08Lydk_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add baby laughing.",
+        "Original_prompt": "A clock making music.",
+        "Target_prompt": "A clock making music, then a baby laughing."
+    },
+    {
+        "Uid": "-v7RsB3lMyg_13000_23000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add door creaking.",
+        "Original_prompt": "A cat meowing multiple times.",
+        "Target_prompt": "A cat meowing multiple times with door creaking."
+    },
+    {
+        "Uid": "1UNF0gLwZ5o_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add firecracker.",
+        "Original_prompt": "A person talks slowly.",
+        "Target_prompt": "A person talks slowly with firecracker."
+    },
+    {
+        "Uid": "-AWZTvUrw1o_100000_110000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add door knocking.",
+        "Original_prompt": "A man speaks and shuffles his feet.",
+        "Target_prompt": "A man speaks and shuffles his feet with door knocking."
+    },
+    {
+        "Uid": "0VBYVWUA7vs_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add people cheering.",
+        "Original_prompt": "A boat speeds by in water.",
+        "Target_prompt": "A boat speeds by in water with people cheering."
+    },
+    {
+        "Uid": "-5kRgp_lxpk_10000_20000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add paper rustling.",
+        "Original_prompt": "Clock ticking with a beep towards the end",
+        "Target_prompt": "Clock ticking with a beep towards the end with paper rustling."
+    },
+    {
+        "Uid": "-55UGnqZsOo_8000_18000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add bicycle bell ringing.",
+        "Original_prompt": "A young female speaks and a cat meows.",
+        "Target_prompt": "A young female speaks and a cat meows with bicycle bell ringing."
+    },
+    {
+        "Uid": "-0PoYyUq4kE_160000_170000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add faucet water dripping.",
+        "Original_prompt": "Crinkling of a paper across the microphone.",
+        "Target_prompt": "Crinkling of a paper across the microphone with faucet water dripping."
+    },
+    {
+        "Uid": "0-Xc6oWa9hs_9000_19000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add man talking.",
+        "Original_prompt": "A man hitting a door and breathing heavily.",
+        "Target_prompt": "A man hitting a door and breathing heavily and the man talking."
+    },
+    {
+        "Uid": "--CHY2qO5zc_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add baby laughing.",
+        "Original_prompt": "A clock is chiming.",
+        "Target_prompt": "A clock is chiming, then baby laughing."
+    },
+    {
+        "Uid": "-DhD6NQulug_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add door knocking.",
+        "Original_prompt": "Multiple electronic beeps.",
+        "Target_prompt": "Multiple electronic beeps with door knocking."
+    },
+    {
+        "Uid": "-8uTrn1Y85U_140000_150000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add cattle moo.",
+        "Original_prompt": "Ducks are quacking and an adult female speaks.",
+        "Target_prompt": "Ducks are quacking, cattle moo, and an adult female speaks."
+    },
+    {
+        "Uid": "-708khmH3vY_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add electronic beeps.",
+        "Original_prompt": "An engine is idling and a man speaks.",
+        "Target_prompt": "An engine is idling and a man speaks with electronic beeps."
+    },
+    {
+        "Uid": "-JFFbS1Z8DE_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add birds chirping.",
+        "Original_prompt": "Sheep are bleating and people are talking.",
+        "Target_prompt": "Sheep are bleating and people are talking in birds chirping."
+    },
+    {
+        "Uid": "0NcHBpoyK70_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add a man talk with a woman.",
+        "Original_prompt": "Beeping occurs, then a motor vehicle engine revs up.",
+        "Target_prompt": "Beeping occurs, then a motor vehicle engine revs up and a man talk with a woman."
+    },
+    {
+        "Uid": "-oLqxMGhq1k_560000_570000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add car honking.",
+        "Original_prompt": "A thunder storm is rolling.",
+        "Target_prompt": "A thunder storm is rolling with a car honking."
+    },
+    {
+        "Uid": "-9D8GR2VBKE_40000_50000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add people cheering.",
+        "Original_prompt": "Man speaks over beeping",
+        "Target_prompt": "Man speaks over beeping, then people cheering."
+    },
+    {
+        "Uid": "-EcQWP49XO0_480000_490000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add a man talking.",
+        "Original_prompt": "A ring tone of a cellular phone.",
+        "Target_prompt": "A ring tone of a cellular phone then a man talking."
+    },
+    {
+        "Uid": "-TDsXxTaw2Q_520000_530000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add metal clanging.",
+        "Original_prompt": "Running water and clanking dishes.",
+        "Target_prompt": "Running water and clanking dishes with metal clanging."
+    },
+    {
+        "Uid": "02z4IwUB7xM_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add hand slapping.",
+        "Original_prompt": "An insect buzzing its wings.",
+        "Target_prompt": "An insect buzzing its wings and hand slapping."
+    },
+    {
+        "Uid": "-Xr-pMPTEeg_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add applause.",
+        "Original_prompt": "A man speaks on mike and sound of some rod.",
+        "Target_prompt": "A man speaks on mike and sound of some rod with applause."
+    },
+    {
+        "Uid": "-I2UgD8y7lA_230000_240000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add man shouting.",
+        "Original_prompt": "Gun firing and shooting during a rain and thunderstorm",
+        "Target_prompt": "Gun firing and shooting during a rain and thunderstorm with a man shouting."
+    },
+    {
+        "Uid": "-WNELSjjnJc_450000_460000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add piano music.",
+        "Original_prompt": "Typing on keyboard.",
+        "Target_prompt": "Typing on keyboard in piano music."
+    },
+    {
+        "Uid": "-Owu1H-JG9w_410000_420000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add water running.",
+        "Original_prompt": "Adult man putting food in oil.",
+        "Target_prompt": "Adult man putting food in oil and water running."
+    },
+    {
+        "Uid": "-ehQwV9uU8s_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add bell ringing.",
+        "Original_prompt": "A dog whimpers and then starts to yip.",
+        "Target_prompt": "A dog whimpers and then starts to yip, while bell ringing."
+    },
+    {
+        "Uid": "-5IoPSM59xM_9000_19000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add gunshot.",
+        "Original_prompt": "A small dog barking.",
+        "Target_prompt": "After a gunshot, a small dog barking."
+    },
+    {
+        "Uid": "1QBLacusQlE_220000_230000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add rain tapping on the roof.",
+        "Original_prompt": "Some people are speaking.",
+        "Target_prompt": "Some people are speaking, while rain tapping on the roof."
+    },
+    {
+        "Uid": "-I1oyppakM0_21000_31000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add bird chirping loudly.",
+        "Original_prompt": "A man speaks and then water stream sound.",
+        "Target_prompt": "A man speaks and then water stream sound with bird chirping loudly."
+    },
+    {
+        "Uid": "-GlBg8R_D1Y_23000_33000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add sheep bleating.",
+        "Original_prompt": "Birds chirping, and a horse walking.",
+        "Target_prompt": "Birds chirping, and a horse walking, a sheep bleating."
+    },
+    {
+        "Uid": "-BJCsQRd4wI_580000_590000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add knocking on the table.",
+        "Original_prompt": "Female voice, shuffling paper.",
+        "Target_prompt": "Female voice, shuffling paper, with knocking on the table."
+    },
+    {
+        "Uid": "--8puiAGLhs_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add man speaking.",
+        "Original_prompt": "Keys jingle as a car attempts to start.",
+        "Target_prompt": "Keys jingle as a car attempts to start with a man speaking."
+    },
+    {
+        "Uid": "4oK_xt3B7io_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add man shouting in the distance.",
+        "Original_prompt": "Boat engine running.",
+        "Target_prompt": "Boat engine running with man shouting in the distance."
+    },
+    {
+        "Uid": "-4LOcUpXMzc_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add door bell ringing.",
+        "Original_prompt": "Mom talking to sneezing baby.",
+        "Target_prompt": "Mom talking to sneezing baby with door bell ringing."
+    },
+    {
+        "Uid": "049wz3ngreg_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add police siren wailing.",
+        "Original_prompt": "Machine whirring sounds.",
+        "Target_prompt": "Machine whirring sounds with police siren wailing."
+    },
+    {
+        "Uid": "-FtiJ38WHYM_50000_60000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add the sound of thunder.",
+        "Original_prompt": "Continuous running water.",
+        "Target_prompt": "Continuous running water with thunder."
+    },
+    {
+        "Uid": "0hxDLZ7idDI_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add dog barking.",
+        "Original_prompt": "An owl is vocalizing",
+        "Target_prompt": "An owl is vocalizing then dog barking."
+    },
+    {
+        "Uid": "--Nu0Zp5uSA_30000_40000",
+        "source": "audiocaps",
+        "Op": "Add",
+        "Instruction": "Add applause.",
+        "Original_prompt": "He is giving a speech.",
+        "Target_prompt": "He is giving a speech amid applause."
+    }
+]

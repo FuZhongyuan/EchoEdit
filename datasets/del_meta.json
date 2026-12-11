@@ -1,0 +1,642 @@
+[
+    {
+        "Uid": "-55ndPicfmY_20000_30000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete man's speaking.",
+        "Original_prompt": "He is speaking, a gun can be head shooting.",
+        "Target_prompt": "A gun can be head shooting."
+    },
+    {
+        "Uid": "2LTlNSIxaog_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete heavy wind.",
+        "Original_prompt": "Heavy wind and running vehicle.",
+        "Target_prompt": "Running vehicle."
+    },
+    {
+        "Uid": "-B2_cFBbzWg_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete sheep bleats.",
+        "Original_prompt": "An adult male speaks and a sheep bleats.",
+        "Target_prompt": "An adult male speaks."
+    },
+    {
+        "Uid": "-88W59dB47w_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete papers rustling.",
+        "Original_prompt": "A woman speaks and there is the sound of papers rustling.",
+        "Target_prompt": "A woman speaks."
+    },
+    {
+        "Uid": "2bhg9MsRRkg_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete music.",
+        "Original_prompt": "Music plays, and an emergency vehicle siren sounds and approaches.",
+        "Target_prompt": "An emergency vehicle siren sounds and approaches."
+    },
+    {
+        "Uid": "-3AAH5MfbnY_580000_590000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete beep.",
+        "Original_prompt": "A man is talking a beep is heard.",
+        "Target_prompt": "A man is talking."
+    },
+    {
+        "Uid": "--Gy6Dsgf1A_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete female speaking.",
+        "Original_prompt": "Water running with a female speaking.",
+        "Target_prompt": "Water running."
+    },
+    {
+        "Uid": "G-SUDENc2sc_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete woman speak.",
+        "Original_prompt": "A man and woman speak.",
+        "Target_prompt": "A man speak."
+    },
+    {
+        "Uid": "-2B69OseZTM_10000_20000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete birds chirping.",
+        "Original_prompt": "A guitar tune is played with birds chirping in the background.",
+        "Target_prompt": "A guitar tune is played."
+    },
+    {
+        "Uid": "1Yt2vKDMtaE_10000_20000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete bees buzz.",
+        "Original_prompt": "A man talks while angry bees buzz.",
+        "Target_prompt": "A man talks."
+    },
+    {
+        "Uid": "4-hEcvhQgsg_170000_180000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete hitting something.",
+        "Original_prompt": "A man is outside hitting something, followed by buzzing bees.",
+        "Target_prompt": "A man is outside, followed by buzzing bees."
+    },
+    {
+        "Uid": "-2mRLePOj4c_20000_30000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete female laughter.",
+        "Original_prompt": "Burping while trying to speak with female laughter.",
+        "Target_prompt": "Burping while trying to speak."
+    },
+    {
+        "Uid": "-5QrBL6MzLg_60000_70000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete wheels roll against the metal track.",
+        "Original_prompt": "A train passes by, its wheels roll against the metal track before honking its horn.",
+        "Target_prompt": "A train passes by, honking its horn."
+    },
+    {
+        "Uid": "0Ozc2H6UgGc_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete splashing in a body of water.",
+        "Original_prompt": "Ducks quacking and splashing in a body of water.",
+        "Target_prompt": "Ducks quacking."
+    },
+    {
+        "Uid": "2LTe9T2zwEM_220000_230000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete squealing.",
+        "Original_prompt": "A motor vehicle engine is running and is revved, squealing occurs, and the engine fades.",
+        "Target_prompt": "A motor vehicle engine is running and is revved, and the engine fades."
+    },
+    {
+        "Uid": "-N2C9l8w3NQ_230000_240000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete footsteps.",
+        "Original_prompt": "A rustling is heard, followed by footsteps.",
+        "Target_prompt": "A rustling is heard."
+    },
+    {
+        "Uid": "1GBCAen4xYA_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete gurgling water.",
+        "Original_prompt": "Whooshing followed by a crash and gurgling water.",
+        "Target_prompt": "Whooshing followed by a crash."
+    },
+    {
+        "Uid": "-3fImGL-sbQ_2000_12000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete boys screaming.",
+        "Original_prompt": "A small burst of air followed by boys screaming and squeaky footsteps.",
+        "Target_prompt": "A small burst of air followed by squeaky footsteps."
+    },
+    {
+        "Uid": "--C2fgwf0vg_200000_210000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete walking on leaves.",
+        "Original_prompt": "A man talking and walking on leaves.",
+        "Target_prompt": "A man talking."
+    },
+    {
+        "Uid": "-1ek_e9vKRk_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete baby crying.",
+        "Original_prompt": "Baby crying, and man and woman speaking.",
+        "Target_prompt": "Man and woman speaking."
+    },
+    {
+        "Uid": "-Er5SvmjJZs_170000_180000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete engine running idle.",
+        "Original_prompt": "A man speaking and an engine running idle.",
+        "Target_prompt": "A man speaking."
+    },
+    {
+        "Uid": "-Bk0bhBbANI_160000_170000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete spraying.",
+        "Original_prompt": "A person talking and spraying from an aerosol.",
+        "Target_prompt": "A person talking."
+    },
+    {
+        "Uid": "-GmKoaX2iMs_50000_60000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete typing.",
+        "Original_prompt": "A man speaking and as well as typing something.",
+        "Target_prompt": "A man speaking."
+    },
+    {
+        "Uid": "-cH0sadQqP8_40000_50000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete beeping on phone.",
+        "Original_prompt": "A man speaking, beeping on phone.",
+        "Target_prompt": "A man speaking."
+    },
+    {
+        "Uid": "-e18zU2EPSE_60000_70000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete toilet flushing.",
+        "Original_prompt": "A man speaking, beeping, toilet flushing.",
+        "Target_prompt": "A man speaking, beeping."
+    },
+    {
+        "Uid": "0WZ3aV7YfSM_50000_60000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete people laugh.",
+        "Original_prompt": "A man and child speaking as people laugh.",
+        "Target_prompt": "A man and child speaking."
+    },
+    {
+        "Uid": "0beJXSg312c_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete children and adults talking.",
+        "Original_prompt": "A duck quacking and children and adults talking.",
+        "Target_prompt": "A duck quacking."
+    },
+    {
+        "Uid": "0fIirhQNXUU_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete people talking.",
+        "Original_prompt": "A horse galloping and people talking.",
+        "Target_prompt": "A horse galloping."
+    },
+    {
+        "Uid": "55bsy32YxyE_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete thunder.",
+        "Original_prompt": "Vibrating metal followed by thunder and heavy rain.",
+        "Target_prompt": "Vibrating metal followed by heavy rain."
+    },
+    {
+        "Uid": "20nyHEh2HW0_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete door closes.",
+        "Original_prompt": "A door closes and a toilet flushes.",
+        "Target_prompt": "A toilet flushes."
+    },
+    {
+        "Uid": "-8-DDEBf4O4_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete dog barking.",
+        "Original_prompt": "The dog is barking while the man and woman speaking.",
+        "Target_prompt": "The man and woman speaking."
+    },
+    {
+        "Uid": "-9uphWeIyj8_6000_16000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete sheep bleeding.",
+        "Original_prompt": "Several sheep are bleeding and a person speaks.",
+        "Target_prompt": "Several person speaks."
+    },
+    {
+        "Uid": "-u21ruqgUJs_130000_140000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete ball bounces.",
+        "Original_prompt": "Some laughing, a ball bounces, a woman and man speak.",
+        "Target_prompt": "Some laughing, a woman and man speak."
+    },
+    {
+        "Uid": "04OWVACEdf0_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete dogs are barking.",
+        "Original_prompt": "People are talking, dogs are barking.",
+        "Target_prompt": "People are talking."
+    },
+    {
+        "Uid": "07uRPBGZDpY_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete dogs barking.",
+        "Original_prompt": "People are talking, dogs are barking.",
+        "Target_prompt": "People are talking."
+    },
+    {
+        "Uid": "-NW2pPAToFM_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete toilet flush.",
+        "Original_prompt": "Foot steps followed by a toilet flush.",
+        "Target_prompt": "Foot steps."
+    },
+    {
+        "Uid": "1Y8s8E-Wroc_20000_30000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete cat meowing.",
+        "Original_prompt": "Horn blowing followed by cat meowing.",
+        "Target_prompt": "Horn blowing."
+    },
+    {
+        "Uid": "-37xjT4JRUA_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete water sounds.",
+        "Original_prompt": "Water sounds and female voice.",
+        "Target_prompt": "Female voice."
+    },
+    {
+        "Uid": "3mrC9pAWIZc_80000_90000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete gun fired.",
+        "Original_prompt": "Helicopter blades are rotating and a gun is fired.",
+        "Target_prompt": "Helicopter blades are rotating."
+    },
+    {
+        "Uid": "-Ih17XFOkSc_370000_380000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete water running.",
+        "Original_prompt": "Woman speaking and water running.",
+        "Target_prompt": "Woman speaking."
+    },
+    {
+        "Uid": "0SrJ2zPEqLs_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete man speaking.",
+        "Original_prompt": "Man speaking foreign language, another man snoring loudly.",
+        "Target_prompt": "Man snoring loudly."
+    },
+    {
+        "Uid": "0Kp0phOZ6m0_20000_30000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete emergency sirens.",
+        "Original_prompt": "Emergency sirens, vehicles driving.",
+        "Target_prompt": "Vehicles driving."
+    },
+    {
+        "Uid": "-9IubYiIpJ4_50000_60000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete adult male speaks.",
+        "Original_prompt": "Someone is typing on a keyboard and an adult male speaks.",
+        "Target_prompt": "Someone is typing on a keyboard."
+    },
+    {
+        "Uid": "-AlpLvWoLKs_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete applauding.",
+        "Original_prompt": "A speech of a person and applauding.",
+        "Target_prompt": "A speech of a person."
+    },
+    {
+        "Uid": "-k2QXjuG1UE_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete crowd cheers.",
+        "Original_prompt": "A crowd cheers and then a woman starts to make a speech.",
+        "Target_prompt": "A woman starts to make a speech."
+    },
+    {
+        "Uid": "-JqxUTqhhLU_140000_150000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete laughter.",
+        "Original_prompt": "Two adult men speaking followed by laughter from a crowd of people.",
+        "Target_prompt": "Two adult men speaking."
+    },
+    {
+        "Uid": "-ahk4QeB0m8_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete an engine revving.",
+        "Original_prompt": "A man speaking, a crowd yelling and an engine revving.",
+        "Target_prompt": "A man speaking, a crowd yelling."
+    },
+    {
+        "Uid": "-K0wP_zCTvA_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete dogs barking.",
+        "Original_prompt": "Birds are chirping and dogs are barking.",
+        "Target_prompt": "Birds are chirping."
+    },
+    {
+        "Uid": "-MIIsQQJO2o_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete running water.",
+        "Original_prompt": "Birds chirping outdoors near running water.",
+        "Target_prompt": "Birds chirping outdoors."
+    },
+    {
+        "Uid": "-SWs9oP1MKQ_10000_20000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete rooster crowing.",
+        "Original_prompt": "Insect buzzing sounds followed by rooster crowing.",
+        "Target_prompt": "Insect buzzing sounds."
+    },
+    {
+        "Uid": "rayaBqKbWpk_160000_170000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete dogs bark.",
+        "Original_prompt": "Birds chirps, dogs bark, rooster crows and goose honks as water is splashing.",
+        "Target_prompt": "Birds chirps, rooster crows and goose honks as water is splashing."
+    },
+    {
+        "Uid": "2F9iORblSyw_90000_100000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete helicopter.",
+        "Original_prompt": "A man talking with a helicopter in the background.",
+        "Target_prompt": "A man talking."
+    },
+    {
+        "Uid": "-szeMToBrRE_60000_70000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete woman coughs.",
+        "Original_prompt": "A woman coughs as the baby starts to cry nearby.",
+        "Target_prompt": "A baby starts to cry nearby."
+    },
+    {
+        "Uid": "03DX8NWJejg_12000_22000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete vehicle motor.",
+        "Original_prompt": "A large vehicle motor is running, and knocking is present.",
+        "Target_prompt": "A large vehicle motor is running."
+    },
+    {
+        "Uid": "-fU6g_dGmAU_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete car horns.",
+        "Original_prompt": "People are cheering and honking their car horns.",
+        "Target_prompt": "People are cheering."
+    },
+    {
+        "Uid": "-r55obRRIBE_20000_30000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete train whistle blows.",
+        "Original_prompt": "A train whistle blows, a bell clangs, and a clacking sound occurs.",
+        "Target_prompt": "A bell clangs, and a clacking sound occurs."
+    },
+    {
+        "Uid": "-RH8_ZSbHhc_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete car horn beeping.",
+        "Original_prompt": "Chatter and then a car horn beeping.",
+        "Target_prompt": "Chatter."
+    },
+    {
+        "Uid": "03pwXmKGLL4_10000_20000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete goat.",
+        "Original_prompt": "A lot of chatter followed by the sound of a goat.",
+        "Target_prompt": "A lot of chatter."
+    },
+    {
+        "Uid": "-q0rTpXqEXs_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete dogs barking.",
+        "Original_prompt": "Applause heard followed by wind, dogs barking.",
+        "Target_prompt": "Applause heard followed by wind."
+    },
+    {
+        "Uid": "-3pJKeifc_M_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete water splashing.",
+        "Original_prompt": "A boat motor is running, water is splashing, and people are speaking.",
+        "Target_prompt": "A boat motor is running, and people are speaking."
+    },
+    {
+        "Uid": "0cfi0pm0nZA_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete people talking.",
+        "Original_prompt": "People are talking and a police siren goes off.",
+        "Target_prompt": "A police siren goes off."
+    },
+    {
+        "Uid": "-5EiLqHCLuI_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete vehicle.",
+        "Original_prompt": "A vehicle approaches quickly and passes, followed by a distant ambulance siren which grows closer and closer.",
+        "Target_prompt": "A distant ambulance siren which grows closer and closer."
+    },
+    {
+        "Uid": "-DawX3hHBzE_170000_180000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete crumpling paper.",
+        "Original_prompt": "A child is speaking quietly while crumpling paper.",
+        "Target_prompt": "A child is speaking quietly."
+    },
+    {
+        "Uid": "-WdIUpjmZDM_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete speech.",
+        "Original_prompt": "A car passing by followed by speech.",
+        "Target_prompt": "A car passing by."
+    },
+    {
+        "Uid": "-XuYrreB4yo_10000_20000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete honk.",
+        "Original_prompt": "Lulling roar of a truck, and then a loud honk.",
+        "Target_prompt": "Lulling roar of a truck."
+    },
+    {
+        "Uid": "-2TWQG-UIug_40000_50000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete horse neighs.",
+        "Original_prompt": "A horse neighs, and a child talks.",
+        "Target_prompt": "A child talks."
+    },
+    {
+        "Uid": "-7x3M4faMEs_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete bomb explodes.",
+        "Original_prompt": "A cat is meowing, and a bomb explodes.",
+        "Target_prompt": "A cat is meowing."
+    },
+    {
+        "Uid": "-8Z_So5pK5A_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete animal squealing.",
+        "Original_prompt": "People are talking, an animal is squealing.",
+        "Target_prompt": "People are talking."
+    },
+    {
+        "Uid": "-VQWMl8qG6s_10000_20000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete horn sound.",
+        "Original_prompt": "Sound of a train followed by a horn sound.",
+        "Target_prompt": "Sound of a train."
+    },
+    {
+        "Uid": "-8_WW57c8S0_530000_540000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete gunshots occur.",
+        "Original_prompt": "Unnatural growling occurs, an adult male speaks, and gunshots occur.",
+        "Target_prompt": "Unnatural growling occurs, an adult male speaks."
+    },
+    {
+        "Uid": "-8uTrn1Y85U_140000_150000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete ducks quacking.",
+        "Original_prompt": "Ducks are quacking and an adult female speaks.",
+        "Target_prompt": "An adult female speaks."
+    },
+    {
+        "Uid": "0VmXmBNzbpU_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete adult male speaks.",
+        "Original_prompt": "Birds are chirping, a dog barks, and an adult male speaks.",
+        "Target_prompt": "Birds are chirping, a dog barks."
+    },
+    {
+        "Uid": "-9-gdbYB2IE_170000_180000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete goat.",
+        "Original_prompt": "Walking heard briefly followed by a goat, a woman speaks and a bird yells in the background.",
+        "Target_prompt": "Walking heard briefly, a woman speaks and a bird yells in the background."
+    },
+    {
+        "Uid": "-sMzJwM0Nno_290000_300000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete dish clinks.",
+        "Original_prompt": "An adult female speaks and a dish clinks.",
+        "Target_prompt": "An adult female speaks."
+    },
+    {
+        "Uid": "-rTQMwxke0o_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete duck quacking.",
+        "Original_prompt": "A man speaks followed by duck quacking.",
+        "Target_prompt": "A man speaks."
+    },
+    {
+        "Uid": "0Fwyi0UBWJc_260000_270000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete girl shouting.",
+        "Original_prompt": "A girl shouting followed by thunder and rain.",
+        "Target_prompt": "Followed by thunder and rain."
+    },
+    {
+        "Uid": "-QEfN8wMTnE_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete toilet flushing.",
+        "Original_prompt": "Toilet flushing then a man speaking with a thick accent.",
+        "Target_prompt": "A man speaking with a thick accent."
+    },
+    {
+        "Uid": "-TO838ZIrV4_0_10000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete thunderstorm.",
+        "Original_prompt": "Thunderstorm followed by a symbol and drums playing.",
+        "Target_prompt": "A symbol and drums playing."
+    },
+    {
+        "Uid": "-VD6if3BpnE_30000_40000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete computer keyboard.",
+        "Original_prompt": "A computer keyboard sound followed by a girl speaking.",
+        "Target_prompt": "A girl speaking."
+    },
+    {
+        "Uid": "S6rANCWox1Q_130000_140000",
+        "source": "audiocaps",
+        "Op": "Delete",
+        "Instruction": "Delete helicopter hover.",
+        "Original_prompt": "A helicopter hovers nearby loudly, followed by a person talking nearby.",
+        "Target_prompt": "A person talking nearby."
+    }
+]

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echoedit-audio"
+version = "0.1.0"
+description = "Inversion-free audio editing with EchoEdit and EchoEdit+"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["torch>=2.7.1", "soundfile>=0.13.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+echoedit = "echoedit.cli:main"
+
+[tool.setuptools]
+packages = ["echoedit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

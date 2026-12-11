@@ -1,0 +1,642 @@
+[
+    {
+        "Uid": "x7DBTRMY4ag_50000_60000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace birds chirp with seagulls squawking.",
+        "Original_prompt": "A man speaks as birds chirp in the distance.",
+        "Target_prompt": "A man speaks as seagulls squawking in the distance."
+    },
+    {
+        "Uid": "ux830PbNV3g_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace motorboat with sewing machine.",
+        "Original_prompt": "A motorboat hums, and then a person talks loudly nearby.",
+        "Target_prompt": "A sewing machine stitching, and then a person talks loudly nearby."
+    },
+    {
+        "Uid": "5TTBCPRrzqk_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace explosion with gunshot.",
+        "Original_prompt": "A large explosion.",
+        "Target_prompt": "A large gunshot."
+    },
+    {
+        "Uid": "zxNDBXs15ho_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace frogs croaking with goat bleating.",
+        "Original_prompt": "A group of frogs croaking as a group of people talk in the distance.",
+        "Target_prompt": "A group of goat bleating as a group of people talk in the distance."
+    },
+    {
+        "Uid": "zgbxosd06Yg_200000_210000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace dishes clatter with toilet flushing.",
+        "Original_prompt": "A man speaks while dishes clatter.",
+        "Target_prompt": "A man speaks while toilet flushing."
+    },
+    {
+        "Uid": "xxyaha69tPM_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace engine revving with train wheel clacking.",
+        "Original_prompt": "Engine revving with loud sirens.",
+        "Target_prompt": "Train wheel clacking with loud sirens."
+    },
+    {
+        "Uid": "xUJhNBep_Pc_20000_30000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace footsteps shuffling with people chatting.",
+        "Original_prompt": "A toilet flushing followed by footsteps shuffling.",
+        "Target_prompt": "A toilet flushing followed by people chatting."
+    },
+    {
+        "Uid": "xnMerCib9Ow_60000_70000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace man talks with man laughs.",
+        "Original_prompt": "A beep sounds several times while a man talks.",
+        "Target_prompt": "A beep sounds several times while a man laughs."
+    },
+    {
+        "Uid": "zoOSk-xzDfw_120000_130000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace birds chirping with thunder rumbling.",
+        "Original_prompt": "A man speaking and multiple birds chirping.",
+        "Target_prompt": "A man speaking and thunder rumbling."
+    },
+    {
+        "Uid": "lp0F1Q9QPZo_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace child with old man.",
+        "Original_prompt": "A child speaks.",
+        "Target_prompt": "An old man speaks."
+    },
+    {
+        "Uid": "q_PHLG2Q87o_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace vehicle engine with thunder storm.",
+        "Original_prompt": "A vehicle engine idles.",
+        "Target_prompt": "A thunder storm coming."
+    },
+    {
+        "Uid": "pmC4pBmbK4Q_40000_50000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace bees are flying and buzzing with music play.",
+        "Original_prompt": "A man is talking as bees are flying and buzzing.",
+        "Target_prompt": "A man is talking as music playing."
+    },
+    {
+        "Uid": "zAqU2rxxIlY_200000_210000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace dripping liquid with phone rings.",
+        "Original_prompt": "Dripping liquid followed by male speech.",
+        "Target_prompt": "Phone rings followed by male speech."
+    },
+    {
+        "Uid": "mlTWDx9Q284_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace honking and laughing with cheering and applause.",
+        "Original_prompt": "Speech followed by honking and laughing.",
+        "Target_prompt": "Speech followed by cheering and applause."
+    },
+    {
+        "Uid": "zbgVkAyG1dY_110000_120000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace chicken crows with horse neighing.",
+        "Original_prompt": "Goats bleat and a distant chicken crows.",
+        "Target_prompt": "Goats bleat and a distant horse neighing."
+    },
+    {
+        "Uid": "zUt56zAg4ys_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace duck quacking with dog barking.",
+        "Original_prompt": "Wind blowing with a duck quacking.",
+        "Target_prompt": "Wind blowing with dog barking."
+    },
+    {
+        "Uid": "zBD1vgpLxtE_70000_80000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace goats bleating with duck quacking.",
+        "Original_prompt": "Clinking of bells with goats bleating.",
+        "Target_prompt": "Clinking of bells with duck quacking."
+    },
+    {
+        "Uid": "rfqqBv3eriU_160000_170000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace rustling with firecrackers crackling.",
+        "Original_prompt": "Water flowing followed by rustling.",
+        "Target_prompt": "Water flowing followed by firecrackers crackling."
+    },
+    {
+        "Uid": "yZ82ZISmRrY_330000_340000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace horn blowing with gunshot.",
+        "Original_prompt": "Hissing followed by a bell ringing and a horn blowing.",
+        "Target_prompt": "Hissing followed by a bell ringing and a gunshot."
+    },
+    {
+        "Uid": "yXk0ydP4u-M_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace explosion with thunder.",
+        "Original_prompt": "Hissing then an explosion.",
+        "Target_prompt": "Hissing then an thunder."
+    },
+    {
+        "Uid": "yoIPKI_iK5E_240000_250000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace clicking with computer keyboard typing.",
+        "Original_prompt": "A man speaking with some clicking.",
+        "Target_prompt": "A man speaking with some computer keyboard typing."
+    },
+    {
+        "Uid": "yK9XfvDZpyw_20000_30000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace wind with seagulls squawking.",
+        "Original_prompt": "A heavy rain falls with some wind.",
+        "Target_prompt": "A heavy rain falls with seagulls squawking."
+    },
+    {
+        "Uid": "EezGnSpoxQw_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace men shout with women shout.",
+        "Original_prompt": "A heavy rain and thunderstorm while men shout.",
+        "Target_prompt": "A heavy rain and thunderstorm while women shout."
+    },
+    {
+        "Uid": "vzhHTYg4TYc_150000_160000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace typing with knocking the door.",
+        "Original_prompt": "A man is typing, and then he talks and laughs.",
+        "Target_prompt": "A man is knocking the door, and then he talks and laughs."
+    },
+    {
+        "Uid": "uUStOJqds3M_10000_20000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace liquid flows with oil sizzling.",
+        "Original_prompt": "A man and a woman talk and laugh while some liquid flows.",
+        "Target_prompt": "A man and a woman talk and laugh while oil sizzling."
+    },
+    {
+        "Uid": "wRcafEANCu0_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace people speaking with electronic beeping.",
+        "Original_prompt": "Small dogs barking followed by people speaking.",
+        "Target_prompt": "Small dogs barking followed by electronic beeping."
+    },
+    {
+        "Uid": "zaAP5Ii-gr0_160000_170000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace whistling with steam hissing.",
+        "Original_prompt": "Tools clacking followed by whistling.",
+        "Target_prompt": "Tools clacking followed by steam hissing."
+    },
+    {
+        "Uid": "zRxwnYo9Jbs_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace gunshot with car horn.",
+        "Original_prompt": "Muffled speech followed by a gunshot, more speech and laughter.",
+        "Target_prompt": "Muffled speech followed by a car horn, more speech and laughter."
+    },
+    {
+        "Uid": "zvxEBvccATc_90000_100000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace Women speak with Male speak.",
+        "Original_prompt": "Women speak with distant sirens.",
+        "Target_prompt": "Male speak with distant sirens."
+    },
+    {
+        "Uid": "zhHLleIs8sE_40000_50000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace snores with wood being sawed.",
+        "Original_prompt": "Somebody snores while others talking.",
+        "Target_prompt": "Wood being sawed while somebody others talking."
+    },
+    {
+        "Uid": "zx8Fy-xH2y4_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace vehicle past with people cheering and applausing.",
+        "Original_prompt": "Sirens ring out as an emergency vehicle speeds past.",
+        "Target_prompt": "Sirens ring out as people cheering and applausing."
+    },
+    {
+        "Uid": "xnJMxRyO_GU_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace engine with flood.",
+        "Original_prompt": "A beep sounds several times while an engine works.",
+        "Target_prompt": "A beep sounds several times while a flood comes."
+    },
+    {
+        "Uid": "yyPsyKd6OXw_360000_370000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace types on a computer keyboard with spray hissing.",
+        "Original_prompt": "A person types on a computer keyboard followed a man speaking.",
+        "Target_prompt": "A person spray hissing followed a man speaking."
+    },
+    {
+        "Uid": "vw7Gy-pNKzs_40000_50000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace audience claps with rain tapping.",
+        "Original_prompt": "An audience claps briefly then a man speaks.",
+        "Target_prompt": "Rain tapping on the eaves then a man speaks."
+    },
+    {
+        "Uid": "yyYkeJTbuvs_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace water burbles with stones rustling in the wind.",
+        "Original_prompt": "Birds chirp while water burbles.",
+        "Target_prompt": "Birds chirp while sand and stones rustling in the wind."
+    },
+    {
+        "Uid": "zU4MJTBtaZo_250000_260000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace objects striking with people coughing.",
+        "Original_prompt": "A man speaks with objects striking in the background.",
+        "Target_prompt": "A man speaks with people coughing in the background."
+    },
+    {
+        "Uid": "z3JmPi5pSi4_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace dishes clacking and pages turning with thunderstorm.",
+        "Original_prompt": "A man speaking with dishes clacking and pages turning in the background.",
+        "Target_prompt": "A man speaking with thunderstorm in the background."
+    },
+    {
+        "Uid": "zmG__s-PYks_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace water dripping with BB gun hitting.",
+        "Original_prompt": "Water dripping into a puddle of water.",
+        "Target_prompt": "BB gun hitting the wall."
+    },
+    {
+        "Uid": "zYw6Vkb1uuU_180000_190000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace bell with drumbeat.",
+        "Original_prompt": "Bell plays and then a baby whimpers and cries.",
+        "Target_prompt": "Drumbeat plays and then a baby whimpers and cries."
+    },
+    {
+        "Uid": "y77REm7oatE_15000_25000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace motor runs with machine gun firing.",
+        "Original_prompt": "People clapping and cheering as a motor runs.",
+        "Target_prompt": "People clapping and cheering as machine gun firing."
+    },
+    {
+        "Uid": "2n4qR03SjnY_10000_20000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace footsteps with paper tearing.",
+        "Original_prompt": "A toilet flushes followed by footsteps.",
+        "Target_prompt": "A toilet flushes followed by paper tearing."
+    },
+    {
+        "Uid": "0A4wT4q1ipA_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace child with old man.",
+        "Original_prompt": "A child is giving a speech.",
+        "Target_prompt": "An old man is giving a speech."
+    },
+    {
+        "Uid": "zZpxFR8alMs_80000_90000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace motor with gunshot and explosion.",
+        "Original_prompt": "Man speaking, motor running and sputtering.",
+        "Target_prompt": "Man speaking, gunshot and explosion."
+    },
+    {
+        "Uid": "zpVLq9KKdOs_14000_24000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace bird chirping with siren wailing.",
+        "Original_prompt": "A bird repeatedly chirping followed by plastic clacking.",
+        "Target_prompt": "A siren repeatedly wailing followed by plastic clacking."
+    },
+    {
+        "Uid": "z9PXBaVhPhs_150000_160000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace water trickling with pan sizzling.",
+        "Original_prompt": "A man talking as water is trickling.",
+        "Target_prompt": "A man talking as pan sizzling."
+    },
+    {
+        "Uid": "ikSxpwLxwKk_200000_210000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace female speaking with male speaking.",
+        "Original_prompt": "Adult female speaking.",
+        "Target_prompt": "Adult male speaking."
+    },
+    {
+        "Uid": "TU1BKNbFTQw_10000_20000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace horn triggered sirens with sheep bleating.",
+        "Original_prompt": "A ring bells, a horn is triggered and a vehicle moves closer.",
+        "Target_prompt": "A ring bells, a sheep bleating and a vehicle moves closer."
+    },
+    {
+        "Uid": "-Mo7R6zQ23M_10000_20000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace crunchy leaves with gently rushing river.",
+        "Original_prompt": "Someone walking through crunchy leaves on a windy day.",
+        "Target_prompt": "Someone walking through gently rushing river on a windy day."
+    },
+    {
+        "Uid": "p1FIXwm6v5M_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace birds tweet with bell ringing.",
+        "Original_prompt": "Birds tweet while wind blows.",
+        "Target_prompt": "Bell ringing wind blows."
+    },
+    {
+        "Uid": "8uE-KtkfqrQ_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace female with male.",
+        "Original_prompt": "An adult female is speaking.",
+        "Target_prompt": "An adult male is speaking."
+    },
+    {
+        "Uid": "luOWIFDXxwo_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace helicopter hovers with keyboard types.",
+        "Original_prompt": "A helicopter hovers nearby loudly.",
+        "Target_prompt": "A keyboard types nearby loudly."
+    },
+    {
+        "Uid": "pUvsnIFi5-4_19000_29000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace clock tick with drum beat.",
+        "Original_prompt": "A clock softly tick locking.",
+        "Target_prompt": "A drum softly beating."
+    },
+    {
+        "Uid": "7Cmy6JK-2Sk_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace dog barking with pig oinking.",
+        "Original_prompt": "Female speaking with dog barking and growling.",
+        "Target_prompt": "Female speaking with pig oinking and growling."
+    },
+    {
+        "Uid": "y-BGwwN17O8_240000_250000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace male with female.",
+        "Original_prompt": "A male talks over keyboard tapping.",
+        "Target_prompt": "A female talks over keyboard tapping."
+    },
+    {
+        "Uid": "zyV6LNpaom0_80000_90000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace spraying with toilet flushing.",
+        "Original_prompt": "A man talking as compressed air is spraying.",
+        "Target_prompt": "A man talking as toilet flushing."
+    },
+    {
+        "Uid": "9c_aZuEydxI_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace applause with plates breaking.",
+        "Original_prompt": "A man speaking followed by applause.",
+        "Target_prompt": "A man speaking followed by plates breaking."
+    },
+    {
+        "Uid": "y5GwM1_9p4g_170000_180000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace small bell tinkles with stream water trickling.",
+        "Original_prompt": "Animals bleat as a small bell tinkles.",
+        "Target_prompt": "Animals bleat as stream water trickling."
+    },
+    {
+        "Uid": "zujOaxRNxKs_320000_330000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace dog barks with gunshot.",
+        "Original_prompt": "A woman and a man talks and laughs, and a dog barks.",
+        "Target_prompt": "A woman and a man talks and laughs, and gunshot."
+    },
+    {
+        "Uid": "zzHKwuQfhpc_17000_27000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace telephone rings with crisp metal clinking.",
+        "Original_prompt": "A crowd of people laughing as a man screams while a telephone rings.",
+        "Target_prompt": "A crowd of people laughing as a man screams while crisp metal clinking."
+    },
+    {
+        "Uid": "vQAFw6Wi5ak_60000_70000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace sneezes twice with keyboard typing.",
+        "Original_prompt": "A man talking as a person coughs then sneezes twice.",
+        "Target_prompt": "A man talking as keyboard typing."
+    },
+    {
+        "Uid": "ZFd2ZlV5rv4_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace repetitive clicking with BB gunshot.",
+        "Original_prompt": "Repetitive clicking followed by chiming bells.",
+        "Target_prompt": "BB gunshot followed by chiming bells."
+    },
+    {
+        "Uid": "cFg6toqUDUs_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace ticktock with water dripping.",
+        "Original_prompt": "A constant ticktock with a steady beat.",
+        "Target_prompt": "A constant water dripping with a steady beat."
+    },
+    {
+        "Uid": "rWDxSq12wEw_160000_170000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace bird calls with goat bleating.",
+        "Original_prompt": "Wind is blowing, a bird calls, and a person whistles.",
+        "Target_prompt": "Wind is blowing, a goat bleating, and a person whistles."
+    },
+    {
+        "Uid": "pdRwIJ7vfds_60000_70000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace duck quacking with helicopter rotor spinning.",
+        "Original_prompt": "Men, women, children speaking, water splashing, and a duck quacking.",
+        "Target_prompt": "Men, women, children speaking, water splashing, and a helicopter rotor spinning."
+    },
+    {
+        "Uid": "vdxgUxqkoZI_190000_200000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace thunder with gunshot.",
+        "Original_prompt": "Loud thunder followed by heavy rain.",
+        "Target_prompt": "Loud gunshot followed by heavy rain."
+    },
+    {
+        "Uid": "YN8cHXmRl3k_150000_160000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace frying food with rock music playing.",
+        "Original_prompt": "Frying food and man speaking.",
+        "Target_prompt": "Rock music playing and man speaking."
+    },
+    {
+        "Uid": "ayHvy-T28Xc_0_10000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace train horn with cheering and screaming.",
+        "Original_prompt": "A sharp horn honks while many people talk.",
+        "Target_prompt": "A cheering and screaming while many people talk."
+    },
+    {
+        "Uid": "kFpmPFFjVmA_20000_30000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace food frying with faucet water running.",
+        "Original_prompt": "Food frying then doorbell ringing.",
+        "Target_prompt": "Faucet water running then doorbell ringing."
+    },
+    {
+        "Uid": "rGmcfQipiNk_20000_30000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace typing keyboard with horse galloping.",
+        "Original_prompt": "In a quiet environment, typing produces clicks on a keyboard.",
+        "Target_prompt": "In a quiet environment, horse galloping."
+    },
+    {
+        "Uid": "zn71_jTQee0_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace food sizzles with crisp leaves crunching.",
+        "Original_prompt": "Food sizzles in a pan as people speak.",
+        "Target_prompt": "Crisp leaves crunching in a pan as people speak."
+    },
+    {
+        "Uid": "zIOokDnjKCM_190000_200000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace oil sizzles with raining hard.",
+        "Original_prompt": "A man speaks while oil sizzles.",
+        "Target_prompt": "A man speaks while raining hard."
+    },
+    {
+        "Uid": "_3wfHRAiPeo_20000_30000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace dog sniffs with Crisp leaves crunching.",
+        "Original_prompt": "A dog sniffs then a dogs barks.",
+        "Target_prompt": "Crisp leaves crunching then a dogs barks."
+    },
+    {
+        "Uid": "0095-_8T5ZY_220000_230000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace train horn with baby crying.",
+        "Original_prompt": "Train horn followed by a man speaking.",
+        "Target_prompt": "Baby crying followed by a man speaking."
+    },
+    {
+        "Uid": "-CZvettHJgI_370000_380000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace crinkling sound with keyboard typing.",
+        "Original_prompt": "A crinkling sound, and then a woman speaking.",
+        "Target_prompt": "A keyboard typing, and then a woman speaking."
+    },
+    {
+        "Uid": "-5Pbwai6jHQ_40000_50000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace sanding sound with water running.",
+        "Original_prompt": "Sanding sound while two men are talking.",
+        "Target_prompt": "Water running sound while two men are talking."
+    },
+    {
+        "Uid": "-9WBkdJq104_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace oil bubbling with plate smashing.",
+        "Original_prompt": "People speaking and oil bubbling and popping.",
+        "Target_prompt": "People speaking and plate smashing."
+    },
+    {
+        "Uid": "hc5jjaAv43g_100000_110000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace tires squeal with birds chirping.",
+        "Original_prompt": "Tires squeal, then a motorcycle engine idles briefly before it accelerates.",
+        "Target_prompt": "Birds chirping, then a motorcycle engine idles briefly before it accelerates."
+    },
+    {
+        "Uid": "fMhXrcqRVeY_260000_270000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace frying food with toilet flushing.",
+        "Original_prompt": "Frying food with female narration.",
+        "Target_prompt": "Toilet flushing with female narration."
+    },
+    {
+        "Uid": "18UWkDuVld4_60000_70000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace dog barks with cat meowing.",
+        "Original_prompt": "A dog barks constantly as rain falls.",
+        "Target_prompt": "A cat meowing constantly as rain falls."
+    },
+    {
+        "Uid": "-0Hxe_afHfg_30000_40000",
+        "source": "audiocaps",
+        "Op": "Replace",
+        "Instruction": "Replace female with male.",
+        "Original_prompt": "Female giving a speech.",
+        "Target_prompt": "Male giving a speech."
+    }
+]
